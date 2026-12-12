@@ -1,6 +1,6 @@
 # Agentic Chatbot
 
-**Agentic Chatbot with Human-in-the-loop, RAG, Evaluation and CI/CD**: a tool-calling chatbot built with **LangGraph** and **Streamlit**. Claude chooses between answering directly and calling one of six tools. Stock purchases require human approval, conversations are saved per thread, the agent is tested with offline and online evaluation, and the app deploys through **GitHub Actions to AWS EC2**.
+**Agentic Chatbot with Human-in-the-loop, RAG, Evaluation and CI/CD**: a tool-calling chatbot built with **LangGraph** and **Streamlit**. Agent chooses between answering directly and calling one of six tools. Stock purchases require human approval, conversations are saved per thread, the agent is tested with offline and online evaluation, and the app deploys through **GitHub Actions to AWS EC2**.
 
 ![Architecture](https://raw.githubusercontent.com/imranr979-lab/Agentic-Chatbot/main/Architecture/Agentic_Chatbot_Architecture.png)
 
