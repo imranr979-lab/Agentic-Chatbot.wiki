@@ -8,4 +8,6 @@
 - [Evaluation](Evaluation)
 - [Configuration](Configuration)
 - [CI/CD on AWS](CI-CD-on-AWS)
+- [Observability](Observability)
+- [Security](Security)
 - [Troubleshooting](Troubleshooting)
