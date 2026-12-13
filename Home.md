@@ -4,6 +4,10 @@
 
 ![Architecture](https://raw.githubusercontent.com/imranr979-lab/Agentic-Chatbot/main/Architecture/Agentic_Chatbot_Architecture.png)
 
+## Platform
+![Architecture](https://raw.githubusercontent.com/imranr979-lab/Agentic-Chatbot/main/Architecture/platform.png)
+
+
 ## At a glance
 | | |
 |---|---|
