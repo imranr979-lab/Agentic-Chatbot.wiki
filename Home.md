@@ -29,4 +29,5 @@
 - [Evaluation](Evaluation): offline and online evaluation
 - [Configuration](Configuration): environment variables and secrets
 - [CI/CD on AWS](CI-CD-on-AWS): pipeline, EC2 setup and rollback
+- [Observability](Observability)
 - [Troubleshooting](Troubleshooting): common problems and code issues to fix
